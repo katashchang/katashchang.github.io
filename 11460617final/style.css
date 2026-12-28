@@ -1,0 +1,67 @@
+* { box-sizing: border-box; }
+body {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: sans-serif;
+    color: #303c34;
+}
+img { display: block; width: 100%; }
+p { margin: 0; line-height: 1.7; }
+h2 { margin: 28px 0 16px; }
+
+/* 封面，標題放在照片左下角 */
+header { position: relative; }
+header img {
+    height: 350px;
+    object-fit: cover;
+    object-position: center bottom;
+}
+.title {
+    position: absolute;
+    left: 16px;
+    bottom: 16px;
+    color: white;
+    background-color: rgba(20,35,33,0.72);
+    padding: 12px 18px;
+}
+h1 { margin: 0 0 4px; font-size: 32px; }
+
+/* 卡片橫排，擺不下就換行 */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.card {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 260px;
+    min-width: 220px;
+    max-width: 510px;
+    background-color: #eff2eb;
+    border-radius: 8px;
+    overflow: hidden;
+}
+/* 照片等比例填滿卡片，點圖可以看完整圖 */
+.card img { aspect-ratio: 4 / 3; object-fit: cover; }
+.card-intro { padding: 16px; }
+h3 { margin: 0 0 8px; color: #385841; }
+
+/* 左圖右文，外距隔開作品區，內距讓內容離開邊框 */
+.about {
+    margin: 32px 0;
+    padding: 20px;
+    border: 1px solid #ced8cc;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: center;
+}
+.about div {
+    flex-grow: 1;
+    flex-basis: 280px;
+    min-width: 0;
+}
+.about h2 { margin-top: 0; }
